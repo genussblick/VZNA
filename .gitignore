@@ -40,5 +40,5 @@ yarn-error.log*
 next-env.d.ts
 
 # env files (re-added after malware cleanup)
+.env*
 !.env.example
-config.bat
